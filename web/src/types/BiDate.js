@@ -132,7 +132,7 @@ export class BiDate {
 
       return new Date(year, month, 15);
     } else {
-      return new Date(this.rough);
+      return new Date(`15 ${this.rough}`);
     }
   }
 }

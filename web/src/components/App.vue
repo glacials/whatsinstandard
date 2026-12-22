@@ -103,7 +103,7 @@ watch(hideAlert20230507, (v) => {
             </div>
           </div>
         </div>
-        <div v-if="false" class="d-flex justify-content-center">
+        <div v-if="rounds.length === 0" class="d-flex justify-content-center">
           <div class="spinner-border my-5" role="status"></div>
           <div class="visually-hidden">Fetching Standard</div>
         </div>
@@ -123,7 +123,9 @@ watch(hideAlert20230507, (v) => {
         <div class="col-md-6">
           <h3 class="pt-3" id="bans">Banned cards</h3>
           <template v-if="bans.length === 0">
-            <i>No cards are banned from Standard right now.</i>
+            <i v-if="rounds.length > 0"
+              >No cards are banned from Standard right now.</i
+            >
           </template>
           <template v-else>
             <p>

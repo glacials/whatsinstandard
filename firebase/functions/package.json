@@ -18,7 +18,7 @@
     "twitter-api-v2": "^1.16.1"
   },
   "devDependencies": {
-    "firebase": "^12.19.0",
+    "firebase": "^13.5.1",
     "firebase-functions-test": "^3.1.1"
   },
   "private": true,
